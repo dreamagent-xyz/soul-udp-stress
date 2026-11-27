@@ -48,7 +48,7 @@ sudo apt install -y gcc make
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/vikrant-project/soul-udp-stress
+git clone https://github.com/dreamagent-xyz/soul-udp-stress
 cd soul-udp-stress
 ```
 
